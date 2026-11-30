@@ -65,17 +65,18 @@
       "pushed": "8mo ago"
     },
     {
-      "repo": "Gemini-Setup",
-      "name": "Gemini-Setup",
-      "description": "Installs and configures Gemini CLI while keeping privacy in mind",
-      "language": "Shell",
-      "language_color": "#89E051",
+      "repo": "FlowType-app",
+      "name": "FlowType-app",
+      "description": "Liquid Glass keyboard for Android, Jetpack Compose MVI with a Rust and C++ core",
+      "language": "Kotlin · Rust · C++",
+      "language_color": "#A97BFF",
       "license": "MIT",
-      "stars": 3,
+      "stars": 0,
       "forks": 0,
       "pulls": 0,
-      "size_kb": 19,
-      "pushed": "8mo ago"
+      "size_kb": 0,
+      "pushed": "today",
+      "language_pinned": true
     },
     {
       "repo": "Extension_Fetcher",

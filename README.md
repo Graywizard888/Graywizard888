@@ -15,7 +15,7 @@
      No longer a link: the intro card above owns the tap-to-replay, so the hero
      stays a card you can select text from instead of hijacking the click.
      Phones get the 720px-wide variant: ~2x the rendered text size, minimal motion. -->
-<picture><source media="(max-width: 820px)" srcset="./hero-mobile.svg?v=61"><img src="./hero.svg?v=63" alt="Hi, I'm Aditya (Graywizard) — script &amp; automation developer" width="100%"/></picture>
+<picture><source media="(max-width: 820px)" srcset="./hero-mobile.svg?v=61"><img src="./hero.svg?v=64" alt="Hi, I'm Aditya (Graywizard) — script &amp; automation developer" width="100%"/></picture>
 
 <br/><br/>
 
@@ -58,7 +58,7 @@
 
 <a href="https://github.com/Graywizard888/Gists_Collection"><picture><source media="(max-width: 820px)" srcset="./builds/p04-mobile.svg?v=58"><img src="./builds/p04.svg?v=58" alt="Gists_Collection — 5 stars, 0 forks, 0 PRs, Lua, MIT" width="100%"></picture></a>
 
-<a href="https://github.com/Graywizard888/Gemini-Setup"><picture><source media="(max-width: 820px)" srcset="./builds/p05-mobile.svg?v=58"><img src="./builds/p05.svg?v=58" alt="Gemini-Setup — 3 stars, 0 forks, 0 PRs, Shell, MIT" width="100%"></picture></a>
+<a href="https://github.com/Graywizard888/FlowType-app"><picture><source media="(max-width: 820px)" srcset="./builds/p05-mobile.svg?v=59"><img src="./builds/p05.svg?v=59" alt="FlowType-app — 0 stars, 0 forks, 0 PRs, Kotlin · Rust · C++, MIT" width="100%"></picture></a>
 
 <a href="https://github.com/Graywizard888/Extension_Fetcher"><picture><source media="(max-width: 820px)" srcset="./builds/p06-mobile.svg?v=58"><img src="./builds/p06.svg?v=58" alt="Extension_Fetcher — 3 stars, 0 forks, 0 PRs, Python, Apache-2.0" width="100%"></picture></a>
 
