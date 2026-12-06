@@ -1,11 +1,11 @@
 {
   "_comment": "Source of truth for everything on the cards that a machine can know: the account-level `profile` numbers and the per-repo `repos` list. `refresh_stats.py` rewrites the machine fields from the GitHub API, then `build.py` redraws the SVGs. Editorial fields - per-repo `name`/`description`/`language_color` and `profile.login` - are hand-tuned for the canvas and the neon palette, so the refresher never touches them.",
-  "generated": "2026-12-05T13:27:21Z",
+  "generated": "2026-12-06T13:38:04Z",
   "profile": {
     "login": "Graywizard888",
     "public_repos": 17,
     "stars": 333,
-    "contributions": 1170,
+    "contributions": 1177,
     "gists": 4,
     "created": "Jun 2024",
     "created_at": "2024-06-15"
@@ -20,8 +20,8 @@
       "license": null,
       "stars": 206,
       "forks": 11,
-      "pulls": 38,
-      "size_kb": 20639,
+      "pulls": 40,
+      "size_kb": 20672,
       "pushed": "today"
     },
     {
@@ -35,7 +35,7 @@
       "forks": 0,
       "pulls": 18,
       "size_kb": 46822,
-      "pushed": "2d ago",
+      "pushed": "today",
       "language_pinned": true
     },
     {
@@ -75,7 +75,7 @@
       "forks": 0,
       "pulls": 0,
       "size_kb": 1,
-      "pushed": "2d ago",
+      "pushed": "3d ago",
       "language_pinned": true
     },
     {
@@ -115,7 +115,7 @@
       "forks": 0,
       "pulls": 1,
       "size_kb": 271,
-      "pushed": "6d ago",
+      "pushed": "7d ago",
       "language_pinned": true
     }
   ]
